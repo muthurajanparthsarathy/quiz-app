@@ -1,9 +1,15 @@
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+[data-next-mark-loading] {
+  display: none !important;
+}
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #FFE6E1;
+  --foreground: #19183B;
+  
 }
+text-[#19183B]
 
 @theme inline {
   --color-background: var(--background);
@@ -19,8 +25,57 @@
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+
+body
+{
+  background-color: #F7F4EA;
 }
+nav {
+  background-color: var(--foreground);
+  display: flex;
+  align-items: center;
+  padding: 10px 40px;
+  /* remove gap here */
+}
+
+nav .nav-links {
+  display: flex;
+  gap: 70px; /* spacing only for links */
+  margin-left: auto; /* pushes links to the right */
+}
+
+nav a {
+  color: #ffffff;
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav .image {
+  margin: 0; /* ensures no margin around image */
+}
+
+.bannerContainer {
+  position: relative; /* required for Next.js fill */
+  width: 100%;
+  height: 450px; /* set your banner height */
+}
+
+
+.quiz-model button
+{
+  background-color: darkgreen;
+}
+/* button
+{
+  background-color: green;
+  color: #F7F4EA;
+}
+
+
+button:nth-child(1)
+{
+  background-color: red;
+  color: #F7F4EA;
+} */
